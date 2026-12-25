@@ -1,4 +1,4 @@
-[![Thanh Xuân Trở Lại](assets/thanh-da.webp)](https://cuonghappypets.github.io/thanh-xuan-tro-lai/)
+[![Thanh Xuân Trở Lại](assets/thanh-da.webp?v=2)](https://cuonghappypets.github.io/thanh-xuan-tro-lai/)
 
 # Thanh Xuân Trở Lại
 
