@@ -118,3 +118,7 @@ Liệu giữa hàng triệu người ở thành phố này, Linh Chi có còn m�
 - [Chương 9 · Đồng tiền đầu tiên](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-09.html)
 - [Chương 10 · Năm dòng giấy](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-10.html)
 - [Chương 11 · Sát giờ cổng · Nháp](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-11.html)
+- [Chương 12 · Bảy phút · Nháp](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-12.html)
+- [Chương 13 · Tháng lương đầu · Nháp](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-13.html)
+- [Chương 14 · Trăm hai lăm · Nháp](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-14.html)
+- [Chương 15 · Chỗ đứng · Nháp](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-15.html)
