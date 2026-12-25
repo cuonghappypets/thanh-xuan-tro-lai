@@ -2,7 +2,7 @@
 
 **Tác giả Dương Kiên** · Tiểu thuyết Việt Nam · Đang sáng tác
 
-[Đọc trên trang truyện](https://cuonghappypets.github.io/thanh-xuan-tro-lai/)
+[Đọc trên trang truyện](https://cuonghappypets.github.io/thanh-xuan-tro-lai/#muc-luc)
 
 | Thông tin | Chi tiết |
 | --- | --- |
@@ -104,3 +104,17 @@ Liệu giữa hàng triệu người ở thành phố này, Linh Chi có còn m�
 *Sài Gòn, tháng Tám năm 2009.*
 
 *Nếu một ngày được trở về tuổi mười tám, bạn sẽ đi tìm ai đầu tiên?*
+
+## Mục lục
+
+- [Chương 1 · Tái khởi 2009](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-01.html)
+- [Chương 2 · Làm ơn… là thật đi](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-02.html)
+- [Chương 3 · Chuyến xe sớm](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-03.html)
+- [Chương 4 · Tám Gian](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-04.html)
+- [Chương 5 · Mùi khói xe](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-05.html)
+- [Chương 6 · Người ngồi phía trước](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-06.html)
+- [Chương 7 · Ba ngàn một giờ](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-07.html)
+- [Chương 8 · Ba mươi phần trăm](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-08.html)
+- [Chương 9 · Đồng tiền đầu tiên](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-09.html)
+- [Chương 10 · Năm dòng giấy](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-10.html)
+- [Chương 11 · Sát giờ cổng · Nháp](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-11.html)
