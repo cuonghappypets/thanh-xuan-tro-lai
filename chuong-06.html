@@ -2,85 +2,134 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Chương 6 · Người ngồi phía trước | Thanh Xuân Trở Lại</title>
 <meta name="author" content="Dương Kiên">
+<meta name="description" content="Chương 6 · Người ngồi phía trước — Thanh Xuân Trở Lại (Dương Kiên).">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="assets/reader.css?v=3">
-<script src="assets/reader.js?v=3"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap">
+<link rel="stylesheet" href="assets/reader.css?v=4">
+<script src="assets/reader.js?v=4"></script>
 </head>
-<body id="dau" class="reader">
-<nav class="bar" aria-label="Trang truyện">
- <a class="brand" aria-label="Thanh Xuân Trở Lại" href="index.html"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span>Thanh Xuân Trở Lại</span></a>
- <button data-step="-1" aria-label="Giảm cỡ chữ">A−</button><button data-step="1" aria-label="Tăng cỡ chữ">A+</button>
- <a href="index.html#muc-luc">Mục lục</a>
- <button id="theme" aria-label="Đổi giao diện sáng tối" title="Đổi giao diện sáng tối"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="moon" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button>
+<body id="dau" class="reader" data-chapter="C0006" data-title="Người ngồi phía trước" data-href="chuong-06.html">
+<nav class="bar" aria-label="Thanh đọc truyện">
+  <a class="brand" aria-label="Về trang chủ Thanh Xuân Trở Lại" href="index.html"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span>Thanh Xuân Trở Lại</span></a>
+  <div class="tool-group">
+    <button data-step="-1" aria-label="Giảm cỡ chữ" title="Giảm cỡ chữ">A−</button>
+    <button data-step="1" aria-label="Tăng cỡ chữ" title="Tăng cỡ chữ">A+</button>
+    <button id="font-toggle" class="font-btn" aria-label="Đổi phông chữ" title="Đổi phông chữ">Aa</button>
+    <button id="theme" aria-label="Đổi nền đọc" title="Đổi nền đọc"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g class="theme-icon icon-paper"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
+  <path class="theme-icon icon-dark" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+  <g class="theme-icon icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+</svg></button>
+    <button id="toc-btn" aria-label="Mở mục lục nhanh" title="Mục lục"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h11"/></svg></button>
+    <noscript><a href="index.html#muc-luc">Mục lục</a></noscript>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
 </nav>
+
+<div id="drawer-backdrop" class="drawer-backdrop"></div>
+<aside id="drawer" class="drawer" aria-hidden="true" aria-label="Mục lục chương">
+  <div class="drawer-head">
+    <strong>Mục lục</strong>
+    <button id="drawer-close" class="drawer-close" aria-label="Đóng mục lục">×</button>
+  </div>
+  <div class="drawer-body">
+    <div class="arc-label">Hồi I · Ngọn lửa bên bờ kè</div>
+<a href="chuong-01.html"><span class="ch-num">01</span><span class="ch-title">Tái khởi 2009</span><span class="draft">Bản mới</span></a>
+<a href="chuong-02.html"><span class="ch-num">02</span><span class="ch-title">Thanh Đa</span><span class="draft">Bản mới</span></a>
+<a href="chuong-03.html"><span class="ch-num">03</span><span class="ch-title">Chuyến xe sớm</span><span class="draft">Bản mới</span></a>
+<a href="chuong-04.html"><span class="ch-num">04</span><span class="ch-title">Tám Gian</span><span class="draft">Bản mới</span></a>
+<a href="chuong-05.html"><span class="ch-num">05</span><span class="ch-title">Mùi khói xe</span><span class="draft">Bản mới</span></a>
+<a href="chuong-06.html" class="is-current"><span class="ch-num">06</span><span class="ch-title">Người ngồi phía trước</span><span class="draft">Bản mới</span></a>
+  </div>
+</aside>
+
 <main>
-<header>Chương 6<h1>Người ngồi phía trước</h1>Dương Kiên</header>
+<header>
+  <div class="ch-kicker"><span>Hồi I · Ngọn lửa bên bờ kè</span><span>·</span><span>Chương 06</span><span class="draft">Bản mới</span></div>
+  <h1>Người ngồi phía trước</h1>
+  <div class="ch-byline"><span>Dương Kiên</span><span>·</span><span>Sáng 27/08/2009 · Đầu ngõ Tám Gian</span><span>·</span><span>~13 phút đọc</span></div>
+</header>
 <article>
 <p>Sáng Thứ Năm, ngày 27 tháng 8 năm 2009.</p>
 <p>Cường thức dậy khi ngoài bãi đất trống phía sau ký túc xá mới có tiếng gà gáy thưa thớt từ mấy khu nhà dân xa xa. Đêm qua anh gần như chỉ chợp mắt được hơn hai tiếng lúc rạng sáng, vậy mà bước xuống khỏi giường lại chẳng thấy chút uể oải nào.</p>
-<p>Anh ôm bộ đồ sạch ra khu nhà tắm cuối dãy, dội nước lạnh lên mặt cho tỉnh táo, thay chiếc áo sơ mi trắng phẳng phiu đã treo sẵn từ tối qua rồi dừng lại một nhịp trước tấm gương nhỏ gắn trên tường gạch men. Đưa tay vuốt gọn mái tóc, chỉnh lại cổ áo ngay ngắn, anh chợt thấy hơi buồn cười với chính mình. Ba mươi lăm tuổi từng ngồi giữa bao cuộc họp lớn nhỏ, ký đủ thứ giấy tờ bạc tỷ mà chẳng mảy may bận tâm chuyện áo quần — thế mà sáng nay, trước một cuộc gặp còn chưa chắc người ta có thèm dừng lại nghe mình nói quá ba câu hay không, anh lại cẩn thận từng nếp cổ áo như một cậu trai mười tám lần đầu đi hẹn.</p>
+<p>Anh ôm bộ đồ sạch ra khu nhà tắm cuối dãy, dội nước lạnh lên mặt cho tỉnh táo, thay chiếc áo sơ mi trắng phẳng phiu đã treo sẵn từ tối qua rồi dừng lại trước tấm gương nhỏ gắn trên tường gạch men. Đưa tay vuốt lại mái tóc, chỉnh cổ áo cho phẳng, anh chợt thấy hơi buồn cười với chính mình. Ba mươi lăm tuổi từng ngồi giữa bao cuộc họp lớn nhỏ, ký đủ thứ giấy tờ bạc tỷ mà chẳng mảy may bận tâm chuyện áo quần — thế mà sáng nay, trước một cuộc gặp còn chưa chắc người ta có thèm dừng lại nghe mình nói quá ba câu hay không, anh lại cẩn thận từng nếp cổ áo như một cậu trai mười tám lần đầu đi hẹn.</p>
 <p>Rút kinh nghiệm buổi sáng hôm qua đứng chờ mỏi mắt ngoài đường Trần Não, lần này vừa rời cổng ký túc xá, Cường đi bộ thẳng một mạch ra trục Xa lộ Hà Nội.</p>
 <p>Trời mới hửng sáng, không khí còn vương hơi sương mát lành. Chuyến xe buýt sớm hướng ra Thủ Đức lướt êm qua những khoảng đất rộng còn thưa nhà cửa. Hơn sáu giờ rưỡi, anh đã bước qua con đường nhựa nội bộ rợp tán dầu, dừng lại ở đầu ngã ba Khu Tám Gian.</p>
-<p>Xóm trọ buổi sớm mang một nhịp sống hoàn toàn khác buổi chiều hôm qua. Không khí trong vắt, mát dịu, thoảng mùi nước đun sôi và mùi bánh mì nóng từ xe hàng rong đẩy ngang qua đầu ngõ. Mấy phòng trọ bắt đầu mở cửa lách tách, sinh viên lục tục dắt xe ra ngoài, tiếng nước xả rào rào vọng ra từ mấy nhà tắm phía sau.</p>
-<p>Sạp nước mía hôm qua giờ này chưa đẩy ra; chếch bên góc đối diện có một quán cà phê cóc nhỏ mới dọn mấy chiếc bàn nhựa thấp sát mép đường. Cường bước lại gọi một ly cà phê đá đựng ly nhựa mỏng, chọn chiếc ghế quay mặt xéo về phía gian phòng đầu dãy có cánh cửa gỗ đã bạc màu sơn.</p>
+<p>Xóm trọ buổi sớm mang một nhịp sống hoàn toàn khác buổi chiều hôm qua. Không khí trong vắt, mát dịu, thoảng mùi nước đun sôi và mùi bánh mì nóng từ xe hàng rong đẩy ngang đầu ngõ. Mấy phòng trọ bắt đầu mở cửa lách tách, sinh viên lục tục dắt xe ra ngoài, tiếng nước xả rào rào vọng ra từ mấy nhà tắm phía sau.</p>
+<p>Sạp nước mía hôm qua giờ này chưa đẩy ra; chếch bên góc đối diện có một quán cà phê cóc nhỏ mới dọn mấy chiếc bàn nhựa thấp sát mép đường. Cường bước lại gọi một ly cà phê đá đựng ly nhựa mỏng năm ngàn, chọn chiếc ghế quay mặt xéo về phía gian phòng đầu dãy có cánh cửa gỗ đã bạc màu sơn.</p>
 <p>Khung cửa vẫn đóng im ỉm. Trước thềm, con mèo tam thể gầy nằm cuộn tròn sát chân tường, đôi mắt khép hờ đón vệt nắng sớm đầu tiên vừa xiên qua mái tôn.</p>
-<p>Cường nhấp một ngụm cà phê đắng lạnh, đặt chiếc ly nhựa xuống mặt bàn. Trong đầu anh từng lướt qua vài cái cớ gọn gàng — mượn chuyện hỏi thuê phòng, giả vờ hỏi đường sang khu khoa Thú y — nhưng rồi anh tự gạt bỏ hết. Với người ngoài anh thừa sức bắt chuyện không để lại dấu vết, nhưng với Linh Chi thì khác: cô nhạy cảm với những thứ sắp đặt vụng về, và cũng chẳng ưa sự không thành thật.</p>
-<p>Thôi thì chẳng cần kịch bản nào cả. Lát nữa thấy cô bước ra, anh cứ đứng dậy đi ngang qua, kiếm một chuyện bình thường nhất ngay trước mắt mà chào một tiếng thật tự nhiên — ví dụ từ chính con mèo tam thể đang nằm ngoài thềm kia. Cô có chỉ gật đầu đáp xã giao rồi đi mất cũng chẳng sao; ít ra giữa hai người sẽ có một điểm khởi đầu tử tế, sạch sẽ từ con số không.</p>
-<p>Đặt nhẹ hai bàn tay lên đầu gối, Cường hít vào một hơi chậm, mắt vẫn dõi về phía cánh cửa gỗ bạc màu bên kia ngõ.</p>
+<p>Cường nhấp một ngụm cà phê đắng lạnh, đặt chiếc ly nhựa xuống mặt bàn. Trong đầu anh từng lướt qua vài cái cớ như mượn chuyện hỏi thuê phòng hay giả vờ hỏi đường sang khu khoa Thú y — nhưng rồi anh tự gạt bỏ hết. Linh Chi nhạy cảm với những thứ sắp đặt vụng về, và cũng chẳng ưa sự không thành thật.</p>
+<p>Thôi thì chẳng cần kịch bản nào cả. Lát nữa thấy cô bước ra, anh cứ đứng dậy đi ngang qua, kiếm một chuyện bình thường nhất ngay trước mắt mà chào một tiếng thật tự nhiên — ví dụ từ chính con mèo tam thể đang nằm ngoài thềm kia. Cô có chỉ đáp xã giao rồi đi mất cũng chẳng sao; ít ra giữa hai người sẽ có một điểm khởi đầu tử tế, sạch sẽ từ con số không.</p>
+<p>Đặt nhẹ hai bàn tay lên đầu gối, Cường hít vào một hơi chậm, mắt dõi về phía cánh cửa gỗ bạc màu bên kia ngõ.</p>
 <p>Gần bảy giờ sáng.</p>
 <p>Tiếng chốt sắt bên trong lạch cạch kéo mở.</p>
-<p>Cánh cửa gỗ hé rộng. Linh Chi bước ra bậc thềm xi măng, khép cửa lại sau lưng rồi chỉnh lại quai chiếc túi vải đã hơi sờn mép trên vai. Mái tóc đen dày hôm nay buộc cao sau gáy, để lộ vầng trán thanh và bờ vai nhỏ trong chiếc áo sơ mi tay ngắn màu xanh nhạt sơ-vin cùng quần jeans tối màu. Nắng sớm cuối tháng Tám xiên qua mép mái tôn, rọi lên gương mặt và vạt áo cô một lớp ánh sáng trong veo — giản dị, thanh thoát mà tươi tắn đến lạ, mang trọn vẻ nhẹ nhõm của những năm tháng thanh xuân hãy còn rất dài phía trước.</p>
+<p>Cánh cửa gỗ hé rộng. Linh Chi bước ra bậc thềm xi măng, khép hờ cửa lại sau lưng rồi chỉnh lại quai chiếc túi vải đã hơi sờn mép trên vai. Mái tóc đen dày hôm nay buộc cao sau gáy, để lộ vầng trán thanh và bờ vai nhỏ trong chiếc áo sơ mi tay ngắn màu xanh nhạt sơ-vin cùng quần jeans tối màu. Nắng sớm cuối tháng Tám xiên qua mép mái tôn, rọi lên gương mặt và vạt áo cô một lớp ánh sáng trong veo — giản dị, thanh thoát mà tươi tắn đến lạ, mang trọn vẻ nhẹ nhõm của những năm tháng thanh xuân hãy còn rất dài phía trước.</p>
 <p>Nghe tiếng bước chân quen, con mèo tam thể sát chân tường vươn vai đứng dậy, lững thững chạy lại cọ đầu vào mũi giày vải của cô.</p>
-<p>Chi bật cười khe khẽ. Cô ngồi xổm xuống bậc thềm, mở ngăn hông chiếc túi vải lấy ra một nhúm hạt khô nhỏ rải xuống mảnh bìa cứng đặt sẵn góc tường. Trong lúc con mèo cúi đầu ăn, những ngón tay mảnh khảnh của cô nhẹ nhàng vuốt dọc sống lưng nó rồi khẽ vén vành tai nó lên kiểm tra một thoáng — đúng cái phản xạ quen thuộc mỗi lần chăm mấy con mèo hoang mà nhiều năm sau anh vẫn thường đứng cạnh nhìn cô làm.</p>
+<p>Chi bật cười khe khẽ. Cô ngồi xổm xuống bậc thềm, mở ngăn hông chiếc túi vải lấy ra một nhúm hạt khô nhỏ rải xuống mảnh bìa cứng đặt sẵn góc tường. Trong lúc con mèo cúi đầu ăn, những ngón tay mảnh khảnh của cô nhẹ nhàng vuốt dọc sống lưng nó rồi khẽ vén vành tai nó lên kiểm tra — đúng cái phản xạ quen thuộc mỗi lần chăm mấy con mèo hoang mà nhiều năm sau anh vẫn thường đứng cạnh nhìn cô làm.</p>
 <p>Trái tim Cường dịu hẳn xuống, một nét cười nhẹ bất giác giãn ra nơi khóe môi.</p>
 <p>Bàn tay phải anh đã đặt lên mép chiếc ghế nhựa, chuẩn bị đứng dậy bước sang bên kia ngõ.</p>
-<p>Đúng lúc ấy, từ đầu đường nội bộ vọng lại tiếng động cơ xe tay ga trầm và êm. Một chiếc xe ga dáng cao sơn đen bóng, thân xe gọn mượt không một vết xước chậm rãi lướt qua mặt ngõ rồi tấp gọn sát mép sân xi măng ngay trước gian phòng đầu dãy.</p>
-<p>Ngón tay Cường khựng lại trên mép ghế nhựa.</p>
-<p>Bước chân chống xuống đất là một thanh niên tầm hăm tư hăm lăm tuổi, dáng người cao ráo, gương mặt sáng sủa điềm đạm sau cặp kính cận gọng mảnh. Anh mặc chiếc sơ mi sẫm màu vải mịn cắt may vừa khít bờ vai, tay áo xắn ngay ngắn tới nửa cẳng tay để lộ mặt đồng hồ dây da mảnh nơi cổ tay trái; bên dưới là quần tây tối màu cùng đôi giày da được đánh xi gọn gàng, mũi giày giữ dáng phẳng phiu. Giữa con ngõ sinh viên lổn nhổn xe số cũ và xe đạp, sự chỉn chu kín đáo ấy tách hẳn khỏi khung cảnh xung quanh mà chẳng cần tới bất kỳ nét phô trương nào.</p>
-<p>Anh tắt máy, tiện tay nhấc chiếc mũ bảo hiểm sơn nhám dày dặn khỏi gương xe cùng một túi giấy gọn gàng đựng đồ ăn sáng mua sẵn từ tiệm bánh:</p>
+<p>Đúng lúc ấy, từ đầu đường nội bộ vọng lại tiếng động cơ xe tay ga trầm và êm. Một chiếc xe ga dáng cao sơn đen bóng, thân xe liền lạc không một vết xước chậm rãi lướt qua mặt ngõ rồi tấp sát mép sân xi măng ngay trước gian phòng đầu dãy.</p>
+<p>Ngón tay Cường dừng lại trên mép ghế nhựa.</p>
+<p>Người thanh niên gạt chân chống bước xuống, tầm hăm tư hăm lăm tuổi, dáng cao ráo, gương mặt sáng sủa điềm đạm sau cặp kính cận gọng mảnh. Anh mặc chiếc sơ mi sẫm màu vải mịn cắt may vừa khít bờ vai, tay áo xắn đều tới nửa cẳng tay để lộ mặt đồng hồ dây da mảnh nơi cổ tay trái; bên dưới là quần tây tối màu cùng đôi giày da được đánh xi bóng sạch, mũi giày giữ dáng phẳng phiu. Giữa con ngõ sinh viên lổn nhổn xe số cũ và xe đạp, sự chỉn chu kín đáo ấy tách hẳn khỏi khung cảnh xung quanh mà chẳng cần tới bất kỳ nét phô trương nào.</p>
+<p>Anh tắt máy, tiện tay nhấc chiếc mũ bảo hiểm sơn nhám dày dặn khỏi gương xe cùng một túi giấy nhỏ đựng đồ ăn sáng mua sẵn từ tiệm bánh:</p>
 <p>“Ăn gì chưa mà còn ngồi chơi với nó vậy?”</p>
 <p>Giọng nói tự nhiên đến mức chẳng cần thêm lời nào cũng đủ thấy giữa hai người đã quen thuộc từ rất lâu.</p>
 <p>Linh Chi ngẩng mặt lên.</p>
 <p>Khoảnh khắc cô nhìn về phía chiếc xe ấy, hơi thở Cường chợt cứng lại.</p>
 <p>Không phải nét cười lễ phép khi gặp người quen. Cũng chẳng phải cái cười vô tư lúc đón bịch đồ từ tay Hạnh chiều hôm qua. Đôi mắt cô sáng bừng lên một thứ ánh sáng mềm mại, gần gũi và tin cậy tuyệt đối — đúng cái ánh nhìn ấm áp mà ở những năm tháng bình yên nhất của đời trước, anh từng tưởng chỉ dành riêng cho mình.</p>
-<p>Chi đứng dậy phủi nhẹ hai bàn tay, bước tới đón lấy túi đồ ăn sáng cho gọn vào ngăn ngoài chiếc túi vải:</p>
+<p>Chi đứng dậy phủi nhẹ hai bàn tay, bước tới đón lấy túi đồ ăn sáng bỏ vào ngăn ngoài chiếc túi vải:</p>
 <p>“Em mới định ra đầu ngõ mua đó. Anh qua sớm vậy?”</p>
 <p>“Sợ em đi nắng.” Chàng trai liếc qua vệt nắng đã bắt đầu rọi gắt ngoài đầu ngõ, giọng hơi làu bàu. “Hôm bữa anh nói em với Hạnh dọn qua căn bên Phan Xích Long đi mà cứ lì hoài — gần chỗ thực tập, đường rộng sáng anh chạy xe hơi qua rước cho đỡ cực. Tiền nhà để anh lo.”</p>
 <p>Chi chỉ cười, khẽ kéo lại quai túi vải trên vai:</p>
 <p>“Ở đây quen rồi mà anh. Dọn đi rồi mấy đứa nhỏ ngoài thềm này ai ngó tới. Với lại em không muốn mắc nợ anh, mà anh cũng biết tính nhỏ Hạnh rồi đó, nó đâu có chịu.”</p>
-<p>Chàng trai nhìn cô một thoáng, khẽ lắc đầu bật cười bất lực:</p>
-<p>“Biết rồi, bạn em cứ thấy anh là mặt đã lạnh tanh rồi. Thôi không ép nữa, lên đi kẻo trễ giờ.”</p>
-<p>Cô đón lấy chiếc mũ bảo hiểm, cài quai gọn gàng rồi ngồi lên yên sau. Chàng trai gạt chân chống, đề nhẹ chiếc xe tay ga êm ru, chậm rãi quay đầu ra phía đường nhựa nội bộ. Ngay lúc bánh xe lăn nhẹ qua gờ xi măng đầu ngõ, hai bàn tay mảnh khảnh của Linh Chi tự nhiên vòng ra phía trước, ôm gọn lấy ngang hông người ngồi phía trước; gương mặt cô hơi nghiêng lại gần bờ vai áo sơ mi sẫm màu kia, cười nói thêm một câu gì đó giữa nắng sớm trong veo.</p>
+<p>Đúng lúc ấy, cánh cửa gỗ bạc màu sau lưng Chi bật mở thêm nửa gang tay. Hạnh bước ra bậc thềm, trên tay cầm cuốn sổ bìa nhựa xanh Chi để quên trên bàn học:</p>
+<p>“Quên sổ ghi chép kìa.”</p>
+<p>Chi kêu nhỏ một tiếng, quay lại nhận lấy. Chàng trai đứng cạnh chiếc xe ga lập tức gật đầu chào rất lịch sự, khóe môi giữ nguyên vẻ hòa nhã:</p>
+<p>“Chào Hạnh, sáng nay đi thực tập ca mấy giờ?”</p>
+<p>Ánh mắt Hạnh lướt ngang qua gương mặt sau cặp kính cận gọng mảnh kia, lạnh tanh, chẳng có lấy một nét xã giao. Cô không đáp câu hỏi, chỉ khẽ gật đầu lấy lệ một cái rồi quay thẳng vào trong phòng, kéo sập cánh cửa gỗ lại bằng tiếng chốt khô khốc.</p>
+<p>Chàng trai nhìn cánh cửa vừa đóng, không hề lộ chút phật ý hay sượng sùng, chỉ lắc đầu bật cười bất lực quay sang Chi:</p>
+<p>“Biết rồi, cứ thấy anh là mặt bạn em đã lạnh tanh. Thôi không ép nữa, lên xe đi kẻo trễ.”</p>
+<p>Chi mỉm cười, đón lấy chiếc mũ bảo hiểm, cài quai xong rồi ngồi lên yên sau. Chàng trai gạt chân chống, đề nhẹ chiếc xe tay ga êm ru, chậm rãi quay đầu ra phía đường nhựa nội bộ. Ngay lúc bánh xe lăn nhẹ qua gờ xi măng đầu ngõ, hai bàn tay mảnh khảnh của Linh Chi tự nhiên vòng ra phía trước, ôm lấy ngang hông người đàn ông kia; gương mặt cô nghiêng lại gần bờ vai áo sơ mi sẫm màu, cười nói thêm một câu gì đó giữa nắng sớm trong veo.</p>
 <p>Mọi thứ quanh quán cà phê cóc như đông cứng lại.</p>
 <p>Bàn tay định chống ghế đứng dậy của Cường đã rút về, nắm chặt quanh chiếc ly nhựa mỏng trên bàn từ lúc nào không hay.</p>
 <p>Một tiếng <em>rắc</em> khô khốc vang lên khe khẽ giữa lòng bàn tay anh.</p>
 <p>Thành ly nhựa bị các ngón tay siết mạnh móp hẳn vào trong. Vài giọt cà phê đá lạnh tràn qua miệng ly, chảy dọc qua kẽ tay anh xuống mặt bàn nhựa, lạnh buốt.</p>
-<p>Cường vẫn không nhúc nhích. Ánh mắt anh dõi theo bóng hai người trên chiếc xe máy nhỏ dần dưới những tán cây dầu, cho tới khi cả chiếc xe rẽ khuất hẳn sau khúc cua cuối đường nội bộ mới chịu buông lỏng.</p>
+<p>Cường vẫn không nhúc nhích. Ánh mắt anh dõi theo bóng hai người trên chiếc xe máy nhỏ dần dưới những tán cây dầu, cho tới khi cả chiếc xe rẽ khuất hẳn sau khúc cua cuối đường nội bộ.</p>
 <p>Khoảng sân xi măng bên kia ngõ lại trở về vẻ yên ắng thường ngày. Cánh cửa gỗ bạc màu vẫn khép im ỉm; bên chân tường chỉ còn lại con mèo tam thể đang cúi đầu liếm nốt mấy hạt thức ăn rơi vãi trên mảnh bìa cứng.</p>
 <p>Lúc này Cường mới từ từ thả những ngón tay cứng đờ ra khỏi chiếc ly nhựa đã móp méo.</p>
-<p>Một luồng nóng rát, chua chát đột ngột dâng ngược lên cổ họng. Cả đêm qua trắng mắt trong màn, anh đã tự dỗ lòng mình bằng đúng một câu <em>“biết đâu lúc này cô vẫn còn một mình”</em> — để rồi ngay buổi sáng hôm sau, giữa nắng sớm sáng rõ chẳng còn chỗ nào để né tránh, anh tận mắt nhìn thấy cô cười rạng rỡ và tựa vào bờ vai một người đàn ông khác.</p>
-<p>Cơn ghen ập tới thật đến mức khó chịu. Trong nửa giây ích kỷ rất con người, anh thấy tức tối trước cái dáng vẻ điềm đạm, chu đáo của chàng trai kia — tức vì người ấy được ở ngay đây, có thể nhẹ nhàng lo cho cô một chỗ ở tử tế hơn, được cô tự nhiên vòng tay ôm lấy ngang hông mà chẳng cần phải giấu mình sau một quán nước cóc bên kia ngõ.</p>
-<p>Rồi ngay sau nửa giây ấy, một nỗi xấu hổ lạnh nhẹ lại từ từ lắng xuống giữa lồng ngực.</p>
-<p>Cô gái vừa rời đi trên yên sau chiếc xe kia mới hai mươi hai tuổi. Cô chưa từng quen anh, chưa từng cùng anh đi qua những năm tháng sau này, cũng chưa từng nợ anh một lời hứa nào. Người đàn ông kia bước vào đời cô trước anh rất lâu, đàng hoàng và tử tế. Anh lấy tư cách gì mà đứng đây ghen tuông hay trách móc?</p>
+<p>Một luồng nóng rát, chua chát dội ngược lên cổ họng. Cả đêm qua trắng mắt trong màn, anh đã tự dỗ lòng mình bằng đúng một câu <em>“biết đâu lúc này cô vẫn còn một mình”</em> — để rồi ngay buổi sáng hôm sau, giữa nắng sớm sáng rõ chẳng còn chỗ nào né tránh, anh tận mắt nhìn thấy cô cười rạng rỡ và nghiêng sát vào bờ vai một người đàn ông khác.</p>
+<p>Cơn ghen bốc lên cay xè sống mũi. Anh thấy hậm hực, thậm chí ích kỷ tới mức tức cả cái dáng vẻ điềm đạm, chu đáo của người đàn ông kia — tức vì gã được đứng ngay trước thềm phòng cô lúc bảy giờ sáng, nhẹ tênh nhắc tới chuyện thuê căn nhà bên Phan Xích Long với xe hơi đưa đón, được cô tự nhiên vòng tay ôm ngang hông mà chẳng cần phải giấu mặt sau một quán nước cóc rẻ tiền bên kia ngõ.</p>
+<p>Cái tự ái của một người đàn ông từng đứng trên cao kéo lồng ngực anh thắt lại. Rồi sau một hồi ngồi trân mắt nhìn khoảng sân vắng, sự thật lạnh lẽo mới thấm dần xuống dưới xương ức.</p>
+<p>Cô gái vừa rời đi trên yên sau chiếc xe kia mới hai mươi hai tuổi. Cô chưa từng quen anh, chưa từng cùng anh đi qua những năm tháng sau này, cũng chưa từng nợ anh một lời hứa nào. Người đàn ông kia bước vào đời cô trước anh rất lâu, nhìn cách ăn nói cũng chẳng phải hạng kệch cỡm hay lấy tiền ép người. Anh lấy tư cách gì mà đứng đây ghen tuông hay trách móc?</p>
 <p>Cường chậm rãi rút mấy tờ khăn giấy mỏng trên hộp nhựa, lau từng vệt cà phê nâu sẫm dính dọc kẽ ngón tay.</p>
-<p>Ánh mắt anh vô thức rơi xuống vạt áo sơ mi trắng phẳng phiu trên người, xuống đôi dép nhựa bình dân dưới chân, rồi dừng lại bên túi quần có chiếc ví vải mỏng tang — nơi đựng số tiền sinh hoạt bố mẹ chắt chiu từ quê cho thằng con út mới bước chân vào giảng đường. Mười tám tuổi. Hai bàn tay trắng. Chưa có lấy một đồng tự làm ra, chưa có nổi một chiếc máy tính riêng; ngay cả ly cà phê năm ngàn anh đang cầm trên tay để ngồi nhìn cô từ bên này đường cũng là tiền mồ hôi nước mắt của bố mẹ.</p>
-<p>Còn người đàn ông vừa khuất sau khúc cua kia — từ chiếc xe ga đắt tiền, vẻ điềm tĩnh kín đáo cho tới sự nhẹ nhõm khi nhắc tới xe hơi với căn nhà bên Phan Xích Long — đã sớm đứng trên một bệ phóng mà cậu sinh viên mười tám tuổi như anh lúc này còn chưa chạm tới nổi mép. Đau hơn cả là người ấy chẳng hề kệch cỡm hay lấy tiền ép người; anh ta đàng hoàng, biết chừng mực và thật lòng thương cô.</p>
-<p>Ký ức mười bảy năm trong đầu không đổi ra được lấy một đồng. Tình nghĩa một đời vợ chồng, ở buổi sáng cuối tháng Tám năm hai ngàn lẻ chín này, cũng chỉ có duy nhất mình anh nhớ.</p>
-<p>Nếu bây giờ anh cứ thế bước sang bên kia ngõ, đứng trước mặt cô — với hai bàn tay trắng và cái thân sinh viên còn chưa tự nuôi nổi mình lúc này, anh lấy cái gì mà tranh với người ta? Lấy cái gì để che chở cho cô, để nếu có ngày được đứng cạnh cô thêm một lần nữa, cô không phải chịu thêm lấy một ngày vất vả nào bên mình?</p>
-<p>Một luồng tự ái sắc lạnh đột ngột chạy dọc sống lưng, đốt tan sạch chút mơ màng mềm yếu còn vương lại suốt bốn ngày qua.</p>
-<p>Đời trước, anh từng hai lần ngã xuống đáy vực, hai lần trắng tay rồi tự mình bò lên, phải tới lần thứ ba mới vừa chạm được vào những năm tháng đẹp đẽ nhất bên cô. Đời này ông trời đã trả lại cho anh tuổi mười tám, trả lại cả mười bảy năm đi trước thời cuộc và cơ hội nhìn thấy cô còn nguyên vẹn ở tuổi hai mươi hai — nếu anh vẫn cam lòng ngồi sau chiếc bàn nhựa rẻ tiền này nhìn cô tựa vào vai người khác, thì kiếp sống lại này coi như uổng phí.</p>
-<p>Muốn bước tới trước mặt cô một cách đường hoàng, không phải giấu mình sau quán nước vỉa hè hay cúi đầu trước bất kỳ ai — trước hết, anh phải có tiền. Phải thật sự giàu, giàu sạch sẽ, đứng vững trên đôi chân mình, và phải nhanh hơn bất cứ ai khác.</p>
-<p>Cường vo gọn tờ khăn giấy đã thấm ướt đặt vào chiếc gạt tàn nhựa, rút mấy ngàn lẻ đặt gọn dưới đế chiếc ly nhựa đã móp méo rồi đứng dậy gật đầu chào chủ quán.</p>
+<p>Ánh mắt anh rơi xuống vạt áo sơ mi trắng phẳng phiu trên người, xuống đôi dép nhựa bình dân dưới chân, rồi dừng lại bên túi quần có chiếc ví vải mỏng tang — nơi đựng số tiền sinh hoạt bố mẹ chắt chiu từ quê cho thằng con út mới bước chân vào giảng đường. Mười tám tuổi. Hai bàn tay trắng. Chưa có lấy một đồng tự làm ra, chưa có nổi một chiếc máy tính riêng; ngay cả ly cà phê năm ngàn anh đang cầm trên tay để ngồi nhìn cô từ bên này đường cũng là tiền mồ hôi nước mắt của bố mẹ.</p>
+<p>Còn người đàn ông vừa khuất sau khúc cua kia — từ chiếc xe ga đắt tiền, vẻ điềm tĩnh kín đáo cho tới sự nhẹ nhõm khi nhắc tới xe hơi với căn nhà bên Phan Xích Long — đã sớm đứng trên một bệ phóng mà cậu sinh viên mười tám tuổi như anh lúc này còn chưa chạm tới nổi mép.</p>
+<p>Ký ức mười bảy năm trong đầu không tự đổi ra được lấy một đồng. Tình nghĩa một đời vợ chồng, ở buổi sáng cuối tháng Tám năm hai ngàn lẻ chín này, cũng chỉ có duy nhất mình anh nhớ.</p>
+<p><em>Mẹ nó, với bộ dạng hiện tại của mình, lấy cái gì mà tranh với người ta?</em></p>
+<p>Một luồng tự ái sắc lạnh chạy dọc sống lưng, đốt tan sạch chút mơ màng mềm yếu còn vương lại suốt bốn ngày qua. Anh chưa từng cần giàu sang để khoe với thiên hạ, cũng thừa biết năng lực của mình chẳng bao giờ để bản thân sống túng thiếu — nhưng nếu bây giờ cứ thế bước sang bên kia ngõ với hai bàn tay trắng này, anh lấy gì để đứng ngang hàng trước mặt cô, lấy gì để giữ trọn người mình thương khi bão tố còn ở phía trước?</p>
+<p>Muốn bước vào đời cô một cách đường hoàng mà không phải cúi đầu hay giấu mặt sau một chiếc bàn nhựa rẻ tiền — trước hết, anh phải đứng vững trên đôi chân mình, có tiền sạch trong tay, và phải đi nhanh hơn tất cả.</p>
+<p>Cường vo tờ khăn giấy đã thấm ướt bỏ vào chiếc gạt tàn nhựa, rút tờ năm ngàn kẹp xuống dưới đế chiếc ly nhựa đã móp méo rồi đứng dậy chào chủ quán.</p>
 <p>Anh không ngoái lại nhìn cánh cửa gỗ bạc màu hay con mèo tam thể sát chân tường thêm lần nào nữa.</p>
 <p>Nắng sáng cuối tháng Tám bắt đầu gắt hơn trên con đường nội bộ dẫn ngược ra bến xe buýt Đại học Nông Lâm. Lối đi rợp bóng cây vẫn y hệt hai ngày qua, nhưng cảm giác bồn chồn vội vã của buổi sáng hôm qua lẫn sự háo hức mong ngóng suốt đêm vừa rồi đã rút sạch khỏi lồng ngực anh. Thay vào đó là một vết nhói âm ỉ nằm sâu bên dưới — và một sự tỉnh táo lạnh, sắc đến lạ kỳ.</p>
 <p>Bước lên chuyến xe buýt quay ngược dọc theo Xa lộ Hà Nội về phía Quận 2, Cường chọn ghế sát cửa sổ, tựa khuỷu tay lên bệ kính nhìn dãy trụ điện cao thế cùng những mái nhà thấp vụt qua trong nắng gắt.</p>
 <p>Cô vẫn đang sống, khỏe mạnh và bình yên. Điều lớn nhất anh cầu xin trên bậc đá bờ kè Thanh Đa đêm hai mươi ba rốt cuộc đã thành sự thật.</p>
-<p>Chuyến xe buýt lăn bánh băng qua đoạn đường bụi trắng hướng về phía Cầu Sài Gòn, bỏ lại vùng ven Thủ Đức lùi dần phía sau lưng. Giữa lồng ngực còn âm ỉ nhói đau, ngọn lửa tưởng đã tắt nguội suốt mấy năm cuối đời trước đột ngột bùng trở lại — lặng lẽ mà dữ dội. Câu hỏi xoay vòng trong đầu Cường lúc này đã không còn là ngày mai ngồi góc nào để chờ nữa, mà là ngày mai bắt đầu từ đâu để kiếm về những đồng tiền đầu tiên, dựng lại tất cả từ chính hai bàn tay này.</p>
+<p>Chuyến xe buýt lăn bánh băng qua đoạn đường bụi trắng hướng về phía Cầu Sài Gòn, bỏ lại vùng ven Thủ Đức lùi dần phía sau lưng. Giữa lồng ngực còn âm ỉ nhói đau, ngọn lửa tưởng đã tắt nguội suốt mấy năm cuối đời trước đột ngột bùng trở lại — lặng lẽ mà dữ dội. Câu hỏi xoay vòng trong đầu Cường lúc này đã không còn là ngày mai ngồi góc nào để chờ nữa, mà là ngay chiều nay bắt đầu từ đâu để kiếm về những đồng tiền đầu tiên, dựng lại tất cả từ chính hai bàn tay này.</p>
 </article>
+<div class="chapter-end"><strong>Hết Hồi I · Ngọn lửa bên bờ kè</strong>Các chương tiếp theo của Hồi II đang được hoàn thiện.</div>
 </main>
-<footer><nav aria-label="Chuyển chương"><a rel="prev" href="chuong-05.html">← Chương 5</a><a href="index.html#muc-luc">Mục lục</a><a rel="next" href="chuong-07.html">Chương 7 →</a></nav></footer>
+<footer>
+  <nav class="pager" aria-label="Chuyển chương">
+    <a class="prev only" rel="prev" href="chuong-05.html"><span class="p-dir">← Chương 5</span><span class="p-title">Mùi khói xe</span></a>
+  </nav>
+  <div class="footer-links">
+    <a href="index.html#muc-luc">Về mục lục</a>
+    <a href="#dau">Lên đầu chương ↑</a>
+  </div>
+</footer>
 </body>
 </html>
