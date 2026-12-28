@@ -811,3 +811,107 @@ footer {
   .pager { grid-template-columns: 1fr; }
   .pager a.next { text-align: left; align-items: flex-start; }
 }
+
+
+/* Chapter Glossary Box (Thuật ngữ trong chương · GitHub Pages) */
+.chapter-glossary {
+  margin: 42px 0 10px;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  font: 14.5px/1.65 var(--sans);
+  color: var(--text);
+  overflow: hidden;
+}
+.chapter-glossary > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 18px;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  font-weight: 600;
+  color: var(--green);
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.15s ease;
+}
+.chapter-glossary > summary::-webkit-details-marker { display: none; }
+.chapter-glossary > summary:hover { background: var(--fill); }
+.chapter-glossary[open] > summary { border-bottom-color: var(--rule-soft); }
+.chapter-glossary .glossary-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.chapter-glossary .glossary-title::before {
+  content: "▸";
+  font-size: 11px;
+  transition: transform 0.16s ease;
+}
+.chapter-glossary[open] .glossary-title::before { transform: rotate(90deg); }
+.chapter-glossary .glossary-count {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.chapter-glossary .glossary-body { padding: 6px 18px 14px; }
+.chapter-glossary table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 4px 0 0;
+  font-size: 14px;
+  line-height: 1.62;
+}
+.chapter-glossary th {
+  text-align: left;
+  padding: 8px 12px 8px 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule);
+}
+.chapter-glossary td {
+  padding: 10px 12px 10px 0;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.chapter-glossary tr:last-child td { border-bottom: 0; }
+.chapter-glossary td:first-child {
+  width: 31%;
+  min-width: 145px;
+  color: var(--ink);
+  font-weight: 600;
+}
+.chapter-glossary td:first-child em { font-weight: 400; color: var(--muted); }
+.chapter-glossary code {
+  font-size: 13px;
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: var(--bg);
+  border: 1px solid var(--rule);
+}
+@media (max-width: 620px) {
+  .chapter-glossary > summary { padding: 12px 14px; }
+  .chapter-glossary .glossary-body { padding: 4px 14px 12px; }
+  .chapter-glossary thead { display: none; }
+  .chapter-glossary tr {
+    display: block;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .chapter-glossary tr:last-child { border-bottom: 0; }
+  .chapter-glossary td {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 2px 0;
+    border: 0;
+  }
+}
