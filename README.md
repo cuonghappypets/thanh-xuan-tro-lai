@@ -37,7 +37,7 @@ Kiên Cường đều biết. Nhưng ngay sau buổi sáng tiễn bố lên chuy
 
 ![Cường tiễn bố ở Bến xe Miền Đông cũ lúc sáng sớm](assets/sai-gon.webp?v=2)
 
-**Anh chỉ muốn tự mắt thấy cô còn sống.**
+**Anh chỉ muốn tận mắt thấy cô còn sống.**
 
 Năm ấy, Linh Chi hai mươi hai tuổi — cô sinh viên năm cuối ngành Thú y, hơn anh bốn tuổi. Cô chưa từng quen Kiên Cường, chưa từng cùng anh ăn những bữa cơm đạm bạc thuở mới lập nghiệp, cũng chưa từng khoác lên mình chiếc váy cưới bước về phía anh.
 
