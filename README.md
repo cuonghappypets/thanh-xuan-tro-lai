@@ -67,61 +67,13 @@ Nếu năm ấy anh đến sớm hơn một chút, vững vàng hơn một chút
 
 *Nếu một ngày được trở về tuổi mười tám, bạn sẽ đi tìm ai đầu tiên?*
 
-## Mục lục · Bản Beta (42 chương)
+## Mục lục
 
-### Hồi I · Người có thể gọi ngay
+### Hồi I · Ngọn lửa bên bờ kè
 
-- [Chương 1 · Tái khởi - 2009](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-01.html) *(Nháp)*
-- [Chương 2 · Làm ơn… là thật đi](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-02.html) *(Nháp)*
-- [Chương 3 · Tuyến 43](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-03.html) *(Nháp)*
-- [Chương 4 · Cổng Quốc lộ 13](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-04.html)
-- [Chương 5 · Hàng cây dầu](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-05.html)
-- [Chương 6 · Cuốn vở quên](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-06.html) *(Nháp)*
-- [Chương 7 · 01:47 AM](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-07.html) *(Nháp)*
-
-### Hồi II · Đồng tiền đầu & Tuần khai giảng
-
-- [Chương 8 · 58 phút](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-08.html) *(Nháp)*
-- [Chương 9 · 30%](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-09.html) *(Nháp)*
-- [Chương 10 · IE6 và nét bút đỏ](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-10.html) *(Nháp)*
-- [Chương 11 · Giảng đường D3](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-11.html) *(Nháp)*
-- [Chương 12 · Sau 19 giờ](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-12.html) *(Nháp)*
-- [Chương 13 · Một triệu gửi về Bắc](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-13.html) *(Nháp)*
-- [Chương 14 · Khung lưới đầu tiên](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-14.html) *(Nháp)*
-
-### Hồi III · Những ngày ở giữa của mùa thu Sài Gòn
-
-- [Chương 15 · Cái bàn sát quạt](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-15.html) *(Nháp)*
-- [Chương 16 · Ly cà phê thua nửa nhịp](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-16.html) *(Nháp)*
-- [Chương 17 · Trưa vắng sếp](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-17.html) *(Nháp)*
-- [Chương 18 · Approved](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-18.html) *(Nháp)*
-- [Chương 19 · 4 USD](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-19.html) *(Nháp)*
-- [Chương 20 · Tiền thật](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-20.html) *(Nháp)*
-- [Chương 21 · Lâm Minh Quân](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-21.html) *(Nháp)*
-- [Chương 22 · 4GB](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-22.html) *(Nháp)*
-- [Chương 23 · Hẹn ra Giêng](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-23.html) *(Nháp)*
-
-### Hồi IV · Đêm Countdown & Đêm đầu phòng riêng
-
-- [Chương 24 · Mùa thi tháng Mười Hai](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-24.html) *(Nháp)*
-- [Chương 25 · Bộ máy bảy triệu chín](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-25.html) *(Nháp)*
-- [Chương 26 · Bốn mươi bảy phút](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-26.html) *(Nháp)*
-- [Chương 27 · Bữa cơm cuối ở Trần Não](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-27.html) *(Nháp)*
-- [Chương 28 · Countdown](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-28.html) *(Nháp)*
-- [Chương 29 · Không còn đồng hồ đếm ngược](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-29.html) *(Nháp)*
-
-### Hồi V · Nắng thao trường & Bản vẽ ngày ba tháng Một
-
-- [Chương 30 · 03/01/2010](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-30.html) *(Nháp)*
-- [Chương 31 · Xóa sạch cột Bitcoin](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-31.html) *(Nháp)*
-- [Chương 32 · Lối sau trại bò](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-32.html) *(Nháp)*
-- [Chương 33 · Đèn chợ đêm Làng Đại học](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-33.html) *(Nháp)*
-- [Chương 34 · Bitcoin 0.2.0](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-34.html) *(Nháp)*
-- [Chương 35 · Đừng điền hộ hôm nay](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-35.html) *(Nháp)*
-- [Chương 36 · Năm trăm đầu tiên](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-36.html) *(Nháp)*
-- [Chương 37 · Lửa trại và gió Hồ Đá](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-37.html) *(Nháp)*
-- [Chương 38 · Bốn nghìn năm trăm](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-38.html) *(Nháp)*
-- [Chương 39 · Mười triệu hai và nửa phút](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-39.html) *(Nháp)*
-- [Chương 40 · Đêm cuối ở Làng Đại học](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-40.html) *(Nháp)*
-- [Chương 41 · Đèn xanh dương](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-41.html) *(Nháp)*
-- [Chương 42 · Gửi máy ở Thanh Đa](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-42.html) *(Nháp)*
+- [Chương 1 · Tái khởi 2009](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-01.html)
+- [Chương 2 · Thanh Đa](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-02.html)
+- [Chương 3 · Chuyến xe sớm](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-03.html)
+- [Chương 4 · Tám Gian](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-04.html)
+- [Chương 5 · Mùi khói xe](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-05.html)
+- [Chương 6 · Người ngồi phía trước](https://cuonghappypets.github.io/thanh-xuan-tro-lai/chuong-06.html)
